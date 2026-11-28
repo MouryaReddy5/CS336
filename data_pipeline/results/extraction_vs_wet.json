@@ -1,0 +1,37 @@
+{
+  "html_records": 21651,
+  "wet_records": 21463,
+  "matched": 21454,
+  "encodings": {
+    "utf-8 (strict decode succeeded)": 21260,
+    "declared charset": 246,
+    "detected: cp1252": 44,
+    "detected: gb18030": 39,
+    "detected: cp1251": 19,
+    "detected: shift_jis": 15,
+    "detected: euc_jp": 6,
+    "detected: cp1250": 5,
+    "detected: iso8859-2": 4,
+    "detected: iso8859-3": 3,
+    "detected: iso8859-11": 2,
+    "detected: cp1258": 2
+  },
+  "empty_extractions": 497,
+  "identical_after_whitespace_normalization": 110,
+  "word_set_jaccard": {
+    "median": 0.9515151515151515,
+    "p10": 0.7582417582417582,
+    "p90": 0.9914285714285714,
+    "frac_ge_0.9": 0.7278829122774307,
+    "frac_lt_0.5": 0.03603057704856903
+  },
+  "char_length_ratio_mine_over_wet": {
+    "median": 1.077666350823105,
+    "p10": 0.8996736371328418,
+    "p90": 1.3447692679391157
+  },
+  "total_chars": {
+    "mine": 152914192,
+    "wet": 138953143
+  }
+}

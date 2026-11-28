@@ -1,0 +1,106 @@
+{
+  "environment": {
+    "torch": "2.15.0",
+    "machine": "arm64",
+    "macos": "27.2.1",
+    "mps_high_watermark_ratio": "0.6",
+    "other_jobs_at_start": [
+      ".venv/bin/python scripts/alignment_plot.py grpo docs/alignment_grpo.png runs/alignment_grpo=GRPO"
+    ],
+    "time": "2026-11-28 21:21:47"
+  },
+  "profiler": {
+    "wall_ms": 2532.6560420216992,
+    "profiler_self_cpu_ms": 11.376890000000008,
+    "top_ops_self_cpu_ms": {
+      "aten::mm": 4.509817999999988,
+      "aten::bmm": 1.277125,
+      "aten::mul": 0.7843810000000015,
+      "aten::add_": 0.4257249999999931,
+      "aten::add": 0.3125519999999999,
+      "aten::copy_": 0.25950300000001336,
+      "aten::index": 0.20578100000000057,
+      "aten::div": 0.18977500000000863
+    }
+  },
+  "config": {
+    "d_model": 768,
+    "d_ff": 3072,
+    "num_layers": 12,
+    "num_heads": 12,
+    "batch": 4,
+    "context": 512
+  },
+  "breakdown": [
+    {
+      "piece": "RMSNorm",
+      "ms": 0.7794959393019478,
+      "std_ms": 0.09062709793654908,
+      "gflop": 0.0,
+      "tflops_per_s": null
+    },
+    {
+      "piece": "QKV projections",
+      "ms": 2.222979295765981,
+      "std_ms": 0.08699348583344368,
+      "gflop": 7.247757312,
+      "tflops_per_s": 3.260380034040133
+    },
+    {
+      "piece": "RoPE (q and k)",
+      "ms": 1.451694528805092,
+      "std_ms": 0.13773393695446426,
+      "gflop": 0.0,
+      "tflops_per_s": null
+    },
+    {
+      "piece": "attention scores QK^T",
+      "ms": 0.827134835223357,
+      "std_ms": 0.03603874427563158,
+      "gflop": 1.610612736,
+      "tflops_per_s": 1.9472190837725691
+    },
+    {
+      "piece": "causal mask + softmax",
+      "ms": 6.379461170096571,
+      "std_ms": 0.3610740415128225,
+      "gflop": 0.0,
+      "tflops_per_s": null
+    },
+    {
+      "piece": "probabilities x V",
+      "ms": 0.7550221343990415,
+      "std_ms": 0.0675275886068539,
+      "gflop": 1.610612736,
+      "tflops_per_s": 2.1331993628000907
+    },
+    {
+      "piece": "output projection",
+      "ms": 0.8805110662554702,
+      "std_ms": 0.06787923404712617,
+      "gflop": 2.415919104,
+      "tflops_per_s": 2.74376915474115
+    },
+    {
+      "piece": "SwiGLU FFN",
+      "ms": 9.949887468246743,
+      "std_ms": 0.23136294499190013,
+      "gflop": 28.991029248,
+      "tflops_per_s": 2.91370423439658
+    },
+    {
+      "piece": "LM head (once per model)",
+      "ms": 8.756736097469304,
+      "std_ms": 0.225219813741622,
+      "gflop": 31.45728,
+      "tflops_per_s": 3.59235217892328
+    },
+    {
+      "piece": "cross-entropy (once per model)",
+      "ms": 5.208097169330964,
+      "std_ms": 0.2115152615319554,
+      "gflop": 0.0,
+      "tflops_per_s": null
+    }
+  ]
+}

@@ -1,0 +1,886 @@
+{
+  "environment": {
+    "torch": "2.15.0",
+    "machine": "arm64",
+    "macos": "27.2.1",
+    "mps_high_watermark_ratio": "0.6",
+    "other_jobs_at_start": [],
+    "time": "2026-11-28 21:26:36",
+    "other_jobs_at_end": []
+  },
+  "results": [
+    {
+      "size": "small",
+      "context": 128,
+      "batch": 4,
+      "dtype": "fp32",
+      "mode": "inference",
+      "warmup": 1,
+      "steps": 2,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 57.86174998502247,
+          "std_ms": 0.21549078605853408,
+          "min_ms": 57.70937498891726,
+          "n": 2
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.4815549850463867,
+          "driver_gib": 1.0084991455078125
+        },
+        "after_forward": {
+          "allocated_gib": 0.4815549850463867,
+          "driver_gib": 1.0084991455078125
+        },
+        "end": {
+          "allocated_gib": 0.4815549850463867,
+          "driver_gib": 1.0084991455078125
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 81.06270898133516
+        },
+        {
+          "forward": 58.01412498112768
+        },
+        {
+          "forward": 57.70937498891726
+        }
+      ]
+    },
+    {
+      "size": "small",
+      "context": 128,
+      "batch": 4,
+      "dtype": "bf16",
+      "mode": "inference",
+      "warmup": 1,
+      "steps": 2,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 35.50039549008943,
+          "std_ms": 0.039038641910310846,
+          "min_ms": 35.47279100166634,
+          "n": 2
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.4815549850463867,
+          "driver_gib": 1.0084991455078125
+        },
+        "after_forward": {
+          "allocated_gib": 0.4815549850463867,
+          "driver_gib": 1.0084991455078125
+        },
+        "end": {
+          "allocated_gib": 0.4815549850463867,
+          "driver_gib": 1.0084991455078125
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 56.03625002549961
+        },
+        {
+          "forward": 35.47279100166634
+        },
+        {
+          "forward": 35.527999978512526
+        }
+      ]
+    },
+    {
+      "size": "small",
+      "context": 128,
+      "batch": 4,
+      "dtype": "fp32",
+      "mode": "train",
+      "warmup": 1,
+      "steps": 2,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 60.25345847592689,
+          "std_ms": 0.9674402012851728,
+          "min_ms": 59.56937494920567,
+          "n": 2
+        },
+        "backward": {
+          "mean_ms": 115.95372902229428,
+          "std_ms": 0.9308763696358611,
+          "min_ms": 115.29550002887845,
+          "n": 2
+        },
+        "optimizer": {
+          "mean_ms": 72.03385449247435,
+          "std_ms": 0.04551999579884502,
+          "min_ms": 72.0016669947654,
+          "n": 2
+        },
+        "total": {
+          "mean_ms": 248.24104199069552,
+          "std_ms": 1.943836566719879,
+          "min_ms": 246.86654197284952,
+          "n": 2
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.4815549850463867,
+          "driver_gib": 1.00848388671875
+        },
+        "after_forward": {
+          "allocated_gib": 1.1636135578155518,
+          "driver_gib": 2.19598388671875
+        },
+        "after_backward": {
+          "allocated_gib": 0.9955427646636963,
+          "driver_gib": 2.19989013671875
+        },
+        "end": {
+          "allocated_gib": 1.4712002277374268,
+          "driver_gib": 3.19989013671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 117.63054196489975,
+          "backward": 129.4169580214657,
+          "optimizer": 80.71504201507196,
+          "total": 327.7625420014374
+        },
+        {
+          "forward": 60.937542002648115,
+          "backward": 116.61195801571012,
+          "optimizer": 72.0660419901833,
+          "total": 249.61554200854152
+        },
+        {
+          "forward": 59.56937494920567,
+          "backward": 115.29550002887845,
+          "optimizer": 72.0016669947654,
+          "total": 246.86654197284952
+        }
+      ]
+    },
+    {
+      "size": "small",
+      "context": 128,
+      "batch": 4,
+      "dtype": "bf16",
+      "mode": "train",
+      "warmup": 1,
+      "steps": 2,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 39.51099998084828,
+          "std_ms": 0.3957435963574844,
+          "min_ms": 39.23116700025275,
+          "n": 2
+        },
+        "backward": {
+          "mean_ms": 65.5175624997355,
+          "std_ms": 0.1916548910691948,
+          "min_ms": 65.38204202661291,
+          "n": 2
+        },
+        "optimizer": {
+          "mean_ms": 72.3792289791163,
+          "std_ms": 0.004979460820016084,
+          "min_ms": 72.37570796860382,
+          "n": 2
+        },
+        "total": {
+          "mean_ms": 177.4077914597001,
+          "std_ms": 0.19910924446827344,
+          "min_ms": 177.26699996273965,
+          "n": 2
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.4815549850463867,
+          "driver_gib": 1.00848388671875
+        },
+        "after_forward": {
+          "allocated_gib": 1.1523678302764893,
+          "driver_gib": 2.15692138671875
+        },
+        "after_backward": {
+          "allocated_gib": 0.9962904453277588,
+          "driver_gib": 2.15692138671875
+        },
+        "end": {
+          "allocated_gib": 1.4733974933624268,
+          "driver_gib": 3.21942138671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 96.23283299151808,
+          "backward": 306.3133339746855,
+          "optimizer": 100.49933299887925,
+          "total": 503.04549996508285
+        },
+        {
+          "forward": 39.79083296144381,
+          "backward": 65.38204202661291,
+          "optimizer": 72.37570796860382,
+          "total": 177.54858295666054
+        },
+        {
+          "forward": 39.23116700025275,
+          "backward": 65.6530829728581,
+          "optimizer": 72.38274998962879,
+          "total": 177.26699996273965
+        }
+      ]
+    },
+    {
+      "size": "small",
+      "context": 256,
+      "batch": 4,
+      "dtype": "fp32",
+      "mode": "inference",
+      "warmup": 1,
+      "steps": 2,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 123.91952099278569,
+          "std_ms": 0.22500704231210664,
+          "min_ms": 123.76041698735207,
+          "n": 2
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.48159313201904297,
+          "driver_gib": 1.0084991455078125
+        },
+        "after_forward": {
+          "allocated_gib": 0.48159313201904297,
+          "driver_gib": 1.0084991455078125
+        },
+        "end": {
+          "allocated_gib": 0.48159313201904297,
+          "driver_gib": 1.0084991455078125
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 139.38966701971367
+        },
+        {
+          "forward": 124.07862499821931
+        },
+        {
+          "forward": 123.76041698735207
+        }
+      ]
+    },
+    {
+      "size": "small",
+      "context": 256,
+      "batch": 4,
+      "dtype": "bf16",
+      "mode": "inference",
+      "warmup": 1,
+      "steps": 2,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 72.86283347639255,
+          "std_ms": 0.24654478160471321,
+          "min_ms": 72.6884999894537,
+          "n": 2
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.48159313201904297,
+          "driver_gib": 1.0084991455078125
+        },
+        "after_forward": {
+          "allocated_gib": 0.48159313201904297,
+          "driver_gib": 1.0084991455078125
+        },
+        "end": {
+          "allocated_gib": 0.48159313201904297,
+          "driver_gib": 1.0084991455078125
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 89.42170900991186
+        },
+        {
+          "forward": 72.6884999894537
+        },
+        {
+          "forward": 73.0371669633314
+        }
+      ]
+    },
+    {
+      "size": "small",
+      "context": 256,
+      "batch": 4,
+      "dtype": "fp32",
+      "mode": "train",
+      "warmup": 1,
+      "steps": 2,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 128.9453959907405,
+          "std_ms": 1.0484922541254478,
+          "min_ms": 128.20400000782683,
+          "n": 2
+        },
+        "backward": {
+          "mean_ms": 258.3626255218405,
+          "std_ms": 0.5813004887598544,
+          "min_ms": 257.9515840043314,
+          "n": 2
+        },
+        "optimizer": {
+          "mean_ms": 73.1035829812754,
+          "std_ms": 0.5408772981805418,
+          "min_ms": 72.72112497594208,
+          "n": 2
+        },
+        "total": {
+          "mean_ms": 460.41160449385643,
+          "std_ms": 1.0889154447047604,
+          "min_ms": 459.64162499876693,
+          "n": 2
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.48159313201904297,
+          "driver_gib": 1.00848388671875
+        },
+        "after_forward": {
+          "allocated_gib": 2.048468828201294,
+          "driver_gib": 3.00848388671875
+        },
+        "after_backward": {
+          "allocated_gib": 0.996938943862915,
+          "driver_gib": 3.01434326171875
+        },
+        "end": {
+          "allocated_gib": 1.511033296585083,
+          "driver_gib": 4.01434326171875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 183.17412497708574,
+          "backward": 268.2605410227552,
+          "optimizer": 82.60091696865857,
+          "total": 534.0355829684995
+        },
+        {
+          "forward": 129.68679197365418,
+          "backward": 258.7736670393497,
+          "optimizer": 72.72112497594208,
+          "total": 461.18158398894593
+        },
+        {
+          "forward": 128.20400000782683,
+          "backward": 257.9515840043314,
+          "optimizer": 73.48604098660871,
+          "total": 459.64162499876693
+        }
+      ]
+    },
+    {
+      "size": "small",
+      "context": 256,
+      "batch": 4,
+      "dtype": "bf16",
+      "mode": "train",
+      "warmup": 1,
+      "steps": 2,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 78.15379198291339,
+          "std_ms": 0.30953596320033977,
+          "min_ms": 77.93491700431332,
+          "n": 2
+        },
+        "backward": {
+          "mean_ms": 148.44122901558876,
+          "std_ms": 3.287369149290141,
+          "min_ms": 146.11670799786225,
+          "n": 2
+        },
+        "optimizer": {
+          "mean_ms": 72.92008350486867,
+          "std_ms": 0.06800035923656536,
+          "min_ms": 72.87199998972937,
+          "n": 2
+        },
+        "total": {
+          "mean_ms": 299.5151045033708,
+          "std_ms": 3.5289047532539155,
+          "min_ms": 297.01979202218354,
+          "n": 2
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.48159313201904297,
+          "driver_gib": 1.00848388671875
+        },
+        "after_forward": {
+          "allocated_gib": 1.737159013748169,
+          "driver_gib": 2.16473388671875
+        },
+        "after_backward": {
+          "allocated_gib": 0.995596170425415,
+          "driver_gib": 3.32098388671875
+        },
+        "end": {
+          "allocated_gib": 1.468308687210083,
+          "driver_gib": 4.32098388671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 134.77991602849215,
+          "backward": 160.7149169431068,
+          "optimizer": 81.85866702115163,
+          "total": 377.3534999927506
+        },
+        {
+          "forward": 78.37266696151346,
+          "backward": 150.76575003331527,
+          "optimizer": 72.87199998972937,
+          "total": 302.0104169845581
+        },
+        {
+          "forward": 77.93491700431332,
+          "backward": 146.11670799786225,
+          "optimizer": 72.96816702000797,
+          "total": 297.01979202218354
+        }
+      ]
+    },
+    {
+      "size": "small",
+      "context": 512,
+      "batch": 4,
+      "dtype": "fp32",
+      "mode": "inference",
+      "warmup": 1,
+      "steps": 2,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 289.9332505185157,
+          "std_ms": 0.31902324349556105,
+          "min_ms": 289.70766701968387,
+          "n": 2
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.48166942596435547,
+          "driver_gib": 1.0084991455078125
+        },
+        "after_forward": {
+          "allocated_gib": 0.48166942596435547,
+          "driver_gib": 1.0084991455078125
+        },
+        "end": {
+          "allocated_gib": 0.48166942596435547,
+          "driver_gib": 1.00848388671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 304.52250002417713
+        },
+        {
+          "forward": 289.70766701968387
+        },
+        {
+          "forward": 290.15883401734754
+        }
+      ]
+    },
+    {
+      "size": "small",
+      "context": 512,
+      "batch": 4,
+      "dtype": "bf16",
+      "mode": "inference",
+      "warmup": 1,
+      "steps": 2,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 188.3698750170879,
+          "std_ms": 1.3540500734301593,
+          "min_ms": 187.4124170280993,
+          "n": 2
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.48166942596435547,
+          "driver_gib": 1.0084991455078125
+        },
+        "after_forward": {
+          "allocated_gib": 0.48166942596435547,
+          "driver_gib": 1.0084991455078125
+        },
+        "end": {
+          "allocated_gib": 0.48166942596435547,
+          "driver_gib": 1.0084991455078125
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 202.12179102236405
+        },
+        {
+          "forward": 187.4124170280993
+        },
+        {
+          "forward": 189.32733300607651
+        }
+      ]
+    },
+    {
+      "size": "small",
+      "context": 512,
+      "batch": 4,
+      "dtype": "fp32",
+      "mode": "train",
+      "warmup": 1,
+      "steps": 2,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 291.64774998207577,
+          "std_ms": 0.5478903856002402,
+          "min_ms": 291.2603329750709,
+          "n": 2
+        },
+        "backward": {
+          "mean_ms": 629.0930834948085,
+          "std_ms": 3.9233827093851206,
+          "min_ms": 626.3188329758123,
+          "n": 2
+        },
+        "optimizer": {
+          "mean_ms": 73.00643750932068,
+          "std_ms": 0.0076898242197142135,
+          "min_ms": 73.00099998246878,
+          "n": 2
+        },
+        "total": {
+          "mean_ms": 993.747270986205,
+          "std_ms": 3.383182148004595,
+          "min_ms": 991.3549999473616,
+          "n": 2
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.48166942596435547,
+          "driver_gib": 1.00848388671875
+        },
+        "after_forward": {
+          "allocated_gib": 4.460635423660278,
+          "driver_gib": 5.01629638671875
+        },
+        "after_backward": {
+          "allocated_gib": 0.982473611831665,
+          "driver_gib": 6.02801513671875
+        },
+        "end": {
+          "allocated_gib": 1.4434826374053955,
+          "driver_gib": 7.02801513671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 353.8293750025332,
+          "backward": 641.2275419570506,
+          "optimizer": 82.10637501906604,
+          "total": 1077.1632919786498
+        },
+        {
+          "forward": 291.2603329750709,
+          "backward": 631.8673340138048,
+          "optimizer": 73.01187503617257,
+          "total": 996.1395420250483
+        },
+        {
+          "forward": 292.0351669890806,
+          "backward": 626.3188329758123,
+          "optimizer": 73.00099998246878,
+          "total": 991.3549999473616
+        }
+      ]
+    },
+    {
+      "size": "small",
+      "context": 512,
+      "batch": 4,
+      "dtype": "bf16",
+      "mode": "train",
+      "warmup": 1,
+      "steps": 2,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 190.77316651237197,
+          "std_ms": 1.1160499891345852,
+          "min_ms": 189.98399999691173,
+          "n": 2
+        },
+        "backward": {
+          "mean_ms": 394.7028545080684,
+          "std_ms": 3.0131877653863297,
+          "min_ms": 392.5722090061754,
+          "n": 2
+        },
+        "optimizer": {
+          "mean_ms": 73.81318748230115,
+          "std_ms": 0.022773786175058396,
+          "min_ms": 73.79708398366347,
+          "n": 2
+        },
+        "total": {
+          "mean_ms": 659.2892085027415,
+          "std_ms": 4.106463968345857,
+          "min_ms": 656.385499984026,
+          "n": 2
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.48166942596435547,
+          "driver_gib": 1.00848388671875
+        },
+        "after_forward": {
+          "allocated_gib": 3.3165314197540283,
+          "driver_gib": 4.07879638671875
+        },
+        "after_backward": {
+          "allocated_gib": 0.996389627456665,
+          "driver_gib": 5.26629638671875
+        },
+        "end": {
+          "allocated_gib": 1.5118420124053955,
+          "driver_gib": 6.32879638671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 252.69983400357887,
+          "backward": 410.6632909970358,
+          "optimizer": 84.36600002460182,
+          "total": 747.7291250252165
+        },
+        {
+          "forward": 191.5623330278322,
+          "backward": 396.8335000099614,
+          "optimizer": 73.79708398366347,
+          "total": 662.1929170214571
+        },
+        {
+          "forward": 189.98399999691173,
+          "backward": 392.5722090061754,
+          "optimizer": 73.82929098093882,
+          "total": 656.385499984026
+        }
+      ]
+    },
+    {
+      "size": "small",
+      "context": 1024,
+      "batch": 4,
+      "dtype": "fp32",
+      "mode": "inference",
+      "warmup": 1,
+      "steps": 2,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 760.4038955178112,
+          "std_ms": 0.022715834258355917,
+          "min_ms": 760.3878329973668,
+          "n": 2
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.48182201385498047,
+          "driver_gib": 1.0084991455078125
+        },
+        "after_forward": {
+          "allocated_gib": 0.48182201385498047,
+          "driver_gib": 2.0084991455078125
+        },
+        "end": {
+          "allocated_gib": 0.48182201385498047,
+          "driver_gib": 2.00848388671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 789.5071670063771
+        },
+        {
+          "forward": 760.4199580382556
+        },
+        {
+          "forward": 760.3878329973668
+        }
+      ]
+    },
+    {
+      "size": "small",
+      "context": 1024,
+      "batch": 4,
+      "dtype": "bf16",
+      "mode": "inference",
+      "warmup": 1,
+      "steps": 2,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 540.5621250101831,
+          "std_ms": 0.6157132259328724,
+          "min_ms": 540.1267500128597,
+          "n": 2
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.48182201385498047,
+          "driver_gib": 1.0084991455078125
+        },
+        "after_forward": {
+          "allocated_gib": 0.48182201385498047,
+          "driver_gib": 2.0084991455078125
+        },
+        "end": {
+          "allocated_gib": 0.48182201385498047,
+          "driver_gib": 2.00848388671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 570.3277920256369
+        },
+        {
+          "forward": 540.1267500128597
+        },
+        {
+          "forward": 540.9975000075065
+        }
+      ]
+    },
+    {
+      "size": "small",
+      "context": 1024,
+      "batch": 4,
+      "dtype": "fp32",
+      "mode": "train",
+      "warmup": 1,
+      "steps": 2,
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.62 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 48.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to dis",
+      "oom": true
+    },
+    {
+      "size": "small",
+      "context": 1024,
+      "batch": 4,
+      "dtype": "bf16",
+      "mode": "train",
+      "warmup": 1,
+      "steps": 2,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 547.4714169977233,
+          "std_ms": 0.4951515483819838,
+          "min_ms": 547.1212919801474,
+          "n": 2
+        },
+        "backward": {
+          "mean_ms": 1245.8248329930939,
+          "std_ms": 17.070677795544928,
+          "min_ms": 1233.7540409644134,
+          "n": 2
+        },
+        "optimizer": {
+          "mean_ms": 74.3505415157415,
+          "std_ms": 0.14313045058880564,
+          "min_ms": 74.24933300353587,
+          "n": 2
+        },
+        "total": {
+          "mean_ms": 1867.6467915065587,
+          "std_ms": 16.432395796574138,
+          "min_ms": 1856.0273330076598,
+          "n": 2
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.48182201385498047,
+          "driver_gib": 1.00848388671875
+        },
+        "after_forward": {
+          "allocated_gib": 8.178279161453247,
+          "driver_gib": 9.11785888671875
+        },
+        "after_backward": {
+          "allocated_gib": 0.99117112159729,
+          "driver_gib": 9.97723388671875
+        },
+        "end": {
+          "allocated_gib": 1.4802563190460205,
+          "driver_gib": 10.32098388671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 616.7807909660041,
+          "backward": 1209.2579590389505,
+          "optimizer": 82.68212497932836,
+          "total": 1908.720874984283
+        },
+        {
+          "forward": 547.1212919801474,
+          "backward": 1257.8956250217743,
+          "optimizer": 74.24933300353587,
+          "total": 1879.2662500054576
+        },
+        {
+          "forward": 547.8215420152992,
+          "backward": 1233.7540409644134,
+          "optimizer": 74.45175002794713,
+          "total": 1856.0273330076598
+        }
+      ]
+    }
+  ]
+}

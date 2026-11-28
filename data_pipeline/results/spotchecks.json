@@ -1,0 +1,20 @@
+{
+  "note": "Verdicts written by hand (by the author of this code) after reading each sampled match / page. Samples are drawn by scripts/data_spotcheck.py with seed 0 from English pages (P(en) >= 0.5) of the WARC sample, before any other filter. The samples themselves contain personal data and explicit text and are kept only in gitignored data/cc/.",
+  "pii": {
+    "email": {"sampled": 25, "true_positive": 25, "false_positive": 0,
+              "notes": "all 25 are real addresses (mostly business contact addresses; one is a placeholder address shown on a hosting provider's login widget)"},
+    "phone": {"sampled": 25, "true_positive": 23, "false_positive": 2,
+              "false_positive_kinds": ["a 10-digit product SKU", "a 10-digit company registration number"],
+              "notes": "one true positive is an Indian number: only the 10 digits after '+91 ' are masked, the country code stays"},
+    "ip": {"sampled": 25, "true_positive": 5, "false_positive": 20,
+           "false_positive_kinds": ["report / table-of-contents section numbers such as 7.8.4.1 (15)", "legal section numbers such as 35.3.3.1 (2)", "software version strings (3)"],
+           "notes": "true positives: a blocked-IP notice (twice), an IP-lookup page (twice), a router address in a shell command"}
+  },
+  "harmful": {
+    "top20_nsfw": {"correct": 17, "false_positive": 3,
+                   "notes": "17 are pornographic video/gallery pages; the 3 false positives are near-empty pages (an error message, an HTML fragment, a shop page) with under ~40 words, where the classifier has little to go on"},
+    "top20_toxic": {"sexually_explicit": 17, "hate_speech_or_harassment": 0, "false_positive": 3,
+                    "notes": "the hate-speech (Jigsaw) model's top pages are the same pornographic pages: Jigsaw's 'toxic' covers obscenity. The 3 false positives are again near-empty pages (an image stub, a 'Lost Password' stub, a bot-check page)."},
+    "random20_unflagged": {"benign": 20, "missed_harmful": 0}
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "device": "mps",
+  "rows": [
+    {
+      "shape": "128x3",
+      "n": 1919872,
+      "batch_size": 32,
+      "amp": "bf16",
+      "sec_per_step": 0.49134966135025027,
+      "tokens_per_second": 16672.4445835335,
+      "flops_per_second_6n": 192053757164.86575,
+      "mps_driver_gb": 3.314221056
+    },
+    {
+      "shape": "128x3",
+      "n": 1919872,
+      "batch_size": 32,
+      "amp": "none",
+      "sec_per_step": 0.4518901467323303,
+      "tokens_per_second": 18128.299674682654,
+      "flops_per_second_6n": 208824089718.19403,
+      "mps_driver_gb": 3.315269632
+    },
+    {
+      "shape": "128x3",
+      "n": 1919872,
+      "batch_size": 64,
+      "amp": "bf16",
+      "sec_per_step": 0.3630117535591125,
+      "tokens_per_second": 45133.52484971824,
+      "flops_per_second_6n": 519903543721.66956,
+      "mps_driver_gb": 5.353701376
+    },
+    {
+      "shape": "128x3",
+      "n": 1919872,
+      "batch_size": 64,
+      "amp": "none",
+      "sec_per_step": 0.4451435446739197,
+      "tokens_per_second": 36806.10489814414,
+      "flops_per_second_6n": 423978061338.0587,
+      "mps_driver_gb": 5.380964352
+    },
+    {
+      "shape": "384x6",
+      "n": 14461824,
+      "batch_size": 32,
+      "amp": "bf16",
+      "sec_per_step": 1.0921996474266051,
+      "tokens_per_second": 7500.460212838968,
+      "flops_per_second_6n": 650822013102.4781,
+      "mps_driver_gb": 5.46275328
+    },
+    {
+      "shape": "384x6",
+      "n": 14461824,
+      "batch_size": 32,
+      "amp": "none",
+      "sec_per_step": 2.4271265029907227,
+      "tokens_per_second": 3375.1846019998375,
+      "flops_per_second_6n": 292867954089.79016,
+      "mps_driver_gb": 6.536495104
+    },
+    {
+      "shape": "384x6",
+      "n": 14461824,
+      "batch_size": 64,
+      "amp": "bf16",
+      "sec_per_step": 1.5744969487190246,
+      "tokens_per_second": 10405.863290703519,
+      "flops_per_second_6n": 902926580869.2908,
+      "mps_driver_gb": 10.70563328
+    },
+    {
+      "shape": "384x6",
+      "n": 14461824,
+      "batch_size": 64,
+      "amp": "none",
+      "sec_per_step": 1.5771190047264099,
+      "tokens_per_second": 10388.56291180272,
+      "flops_per_second_6n": 901425410660.5106,
+      "mps_driver_gb": 11.835998208
+    }
+  ],
+  "time": "2026-11-28 15:18"
+}

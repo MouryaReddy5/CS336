@@ -1,0 +1,43 @@
+{
+  "docs_with_text": 21154,
+  "english_fraction_docs": 0.4242223692918597,
+  "english_fraction_chars": 0.4123235974332508,
+  "top_languages": {
+    "en": 0.4242,
+    "ru": 0.0655,
+    "de": 0.0646,
+    "fr": 0.0515,
+    "es": 0.0493,
+    "ja": 0.0486,
+    "zh": 0.0478,
+    "it": 0.0268,
+    "pt": 0.0255,
+    "pl": 0.0189,
+    "nl": 0.0184,
+    "tr": 0.0137
+  },
+  "english_score_quantiles": {
+    "0.05": 0.4,
+    "0.1": 0.496,
+    "0.25": 0.639,
+    "0.5": 0.783
+  },
+  "english_docs_with_score_below": {
+    "0.5": 924,
+    "0.65": 2380,
+    "0.8": 4866
+  },
+  "hand_labeled": 50,
+  "hand_label_accuracy": 1.0,
+  "hand_label_errors": [],
+  "english_at_0.5": {
+    "tp": 25,
+    "fp": 0,
+    "fn": 0
+  },
+  "english_at_0.65": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 8
+  }
+}

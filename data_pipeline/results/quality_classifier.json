@@ -1,0 +1,21 @@
+{
+  "examples_per_class": 7433,
+  "train": 13379,
+  "valid": 1487,
+  "valid_accuracy": 0.9865501008742434,
+  "precision_wiki": 0.9823369565217391,
+  "recall_wiki": 0.9904109589041096,
+  "confusion": {
+    "tp": 723,
+    "fp": 13,
+    "fn": 7,
+    "tn": 744
+  },
+  "hyperparameters": {
+    "epoch": 5,
+    "lr": 0.5,
+    "wordNgrams": 2,
+    "dim": 64,
+    "max_words": 500
+  }
+}

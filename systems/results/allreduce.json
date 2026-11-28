@@ -1,0 +1,96 @@
+{
+  "environment": {
+    "torch": "2.15.0",
+    "machine": "arm64",
+    "macos": "27.2.1",
+    "mps_high_watermark_ratio": "0.6",
+    "other_jobs_at_start": [],
+    "time": "2026-11-28 21:36:00"
+  },
+  "results": [
+    {
+      "world_size": 2,
+      "size_mb": 1,
+      "mean_ms": 0.3910457016900182,
+      "std_ms": 0.011213937260642043,
+      "bus_bandwidth_gbps": 2.55724585560769
+    },
+    {
+      "world_size": 2,
+      "size_mb": 10,
+      "mean_ms": 2.3048459144774824,
+      "std_ms": 0.85109835937979,
+      "bus_bandwidth_gbps": 4.338684827990786
+    },
+    {
+      "world_size": 2,
+      "size_mb": 100,
+      "mean_ms": 14.460287301335484,
+      "std_ms": 0.12293410857414365,
+      "bus_bandwidth_gbps": 6.9154919204658185
+    },
+    {
+      "world_size": 2,
+      "size_mb": 1000,
+      "mean_ms": 169.59106258582324,
+      "std_ms": 26.090615808614324,
+      "bus_bandwidth_gbps": 5.896537145015764
+    },
+    {
+      "world_size": 4,
+      "size_mb": 1,
+      "mean_ms": 1.5391709981486201,
+      "std_ms": 0.26560308669352445,
+      "bus_bandwidth_gbps": 0.9745505871694979
+    },
+    {
+      "world_size": 4,
+      "size_mb": 10,
+      "mean_ms": 3.8840000866912305,
+      "std_ms": 0.14430411583112107,
+      "bus_bandwidth_gbps": 3.8619978540676247
+    },
+    {
+      "world_size": 4,
+      "size_mb": 100,
+      "mean_ms": 40.6988704809919,
+      "std_ms": 3.8615183163239406,
+      "bus_bandwidth_gbps": 3.6856059695822854
+    },
+    {
+      "world_size": 4,
+      "size_mb": 1000,
+      "mean_ms": 367.8949084947817,
+      "std_ms": 9.56800024466009,
+      "bus_bandwidth_gbps": 4.077251316516321
+    },
+    {
+      "world_size": 6,
+      "size_mb": 1,
+      "mean_ms": 2.378066611709073,
+      "std_ms": 0.6629945028162899,
+      "bus_bandwidth_gbps": 0.7008494457053346
+    },
+    {
+      "world_size": 6,
+      "size_mb": 10,
+      "mean_ms": 6.328724813647568,
+      "std_ms": 0.15139166492455894,
+      "bus_bandwidth_gbps": 2.633495239155582
+    },
+    {
+      "world_size": 6,
+      "size_mb": 100,
+      "mean_ms": 60.76770400395617,
+      "std_ms": 0.2974476159277665,
+      "bus_bandwidth_gbps": 2.742684940932048
+    },
+    {
+      "world_size": 6,
+      "size_mb": 1000,
+      "mean_ms": 612.4167835048866,
+      "std_ms": 12.740194931562367,
+      "bus_bandwidth_gbps": 2.7214581826583273
+    }
+  ]
+}

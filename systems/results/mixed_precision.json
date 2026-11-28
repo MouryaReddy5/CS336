@@ -1,0 +1,66 @@
+{
+  "environment": {
+    "torch": "2.15.0",
+    "machine": "arm64",
+    "macos": "27.2.1",
+    "mps_high_watermark_ratio": "0.6",
+    "other_jobs_at_start": [],
+    "time": "2026-11-28 21:21:39"
+  },
+  "accumulation": [
+    {
+      "case": "fp32 accumulator, fp32 addend",
+      "result": 10.000133514404297,
+      "error": 0.000133514404296875,
+      "1000 x rounded addend": 9.999999776482582
+    },
+    {
+      "case": "fp16 accumulator, fp16 addend",
+      "result": 9.953125,
+      "error": -0.046875,
+      "1000 x rounded addend": 10.00213623046875
+    },
+    {
+      "case": "fp32 accumulator, fp16 addend",
+      "result": 10.00213623046875,
+      "error": 0.00213623046875,
+      "1000 x rounded addend": 10.00213623046875
+    },
+    {
+      "case": "fp32 accumulator, fp16 addend upcast explicitly",
+      "result": 10.00213623046875,
+      "error": 0.00213623046875,
+      "1000 x rounded addend": 10.00213623046875
+    },
+    {
+      "case": "bf16 accumulator, bf16 addend",
+      "result": 4.0,
+      "error": -6.0,
+      "1000 x rounded addend": 10.009765625
+    },
+    {
+      "case": "fp32 accumulator, bf16 addend",
+      "result": 10.009765625,
+      "error": 0.009765625,
+      "1000 x rounded addend": 10.009765625
+    }
+  ],
+  "autocast_dtypes": {
+    "torch.float16": {
+      "parameters": "torch.float32",
+      "fc1 output": "torch.float16",
+      "layernorm output": "torch.float32",
+      "logits": "torch.float16",
+      "loss": "torch.float32",
+      "gradients": "torch.float32"
+    },
+    "torch.bfloat16": {
+      "parameters": "torch.float32",
+      "fc1 output": "torch.bfloat16",
+      "layernorm output": "torch.float32",
+      "logits": "torch.bfloat16",
+      "loss": "torch.float32",
+      "gradients": "torch.float32"
+    }
+  }
+}

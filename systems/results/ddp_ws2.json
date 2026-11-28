@@ -1,0 +1,372 @@
+{
+  "environment": {
+    "torch": "2.15.0",
+    "machine": "arm64",
+    "macos": "27.2.1",
+    "mps_high_watermark_ratio": "0.6",
+    "other_jobs_at_start": [],
+    "time": "2026-11-28 21:36:02",
+    "other_jobs_at_end": []
+  },
+  "config": {
+    "world_size": 2,
+    "size": "small",
+    "context": 128,
+    "batch": 2,
+    "warmup": 2,
+    "steps": 8
+  },
+  "results": [
+    {
+      "variant": "no_comm",
+      "world_size": 2,
+      "summary": {
+        "compute": {
+          "mean_ms": 334.9460834870115,
+          "std_ms": 16.040721056016288
+        },
+        "sync": {
+          "mean_ms": 0.0012916279956698418,
+          "std_ms": 0.00034051420086295516
+        },
+        "optimizer": {
+          "mean_ms": 177.40718248387566,
+          "std_ms": 22.038882632499902
+        },
+        "total": {
+          "mean_ms": 511.0934012409416,
+          "std_ms": 30.148691867812946
+        }
+      },
+      "memory": [
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 2.6576690673828125,
+          "rss_after_init_gib": 0.9258270263671875
+        },
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 2.6661376953125,
+          "rss_after_init_gib": 0.9257659912109375
+        }
+      ],
+      "ranks_identical": false
+    },
+    {
+      "variant": "naive",
+      "world_size": 2,
+      "summary": {
+        "compute": {
+          "mean_ms": 317.27587498608045,
+          "std_ms": 6.02356812660308
+        },
+        "sync": {
+          "mean_ms": 121.65115611423971,
+          "std_ms": 3.2559851676275997
+        },
+        "optimizer": {
+          "mean_ms": 160.6895572549547,
+          "std_ms": 3.7947402634898824
+        },
+        "total": {
+          "mean_ms": 594.2095312420861,
+          "std_ms": 8.003170910521375
+        }
+      },
+      "memory": [
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 2.6605072021484375,
+          "rss_after_init_gib": 0.925628662109375
+        },
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 2.6720123291015625,
+          "rss_after_init_gib": 0.9250946044921875
+        }
+      ],
+      "ranks_identical": true
+    },
+    {
+      "variant": "flat",
+      "world_size": 2,
+      "summary": {
+        "compute": {
+          "mean_ms": 318.05828648793977,
+          "std_ms": 7.228511732035781
+        },
+        "sync": {
+          "mean_ms": 172.94595287239645,
+          "std_ms": 15.923615773953195
+        },
+        "optimizer": {
+          "mean_ms": 158.03232800681144,
+          "std_ms": 8.100694984053739
+        },
+        "total": {
+          "mean_ms": 639.627739743446,
+          "std_ms": 23.20720659870812
+        }
+      },
+      "memory": [
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 3.1285400390625,
+          "rss_after_init_gib": 0.9253997802734375
+        },
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 3.1213836669921875,
+          "rss_after_init_gib": 0.925048828125
+        }
+      ],
+      "ranks_identical": true
+    },
+    {
+      "variant": "individual",
+      "world_size": 2,
+      "summary": {
+        "compute": {
+          "mean_ms": 359.9385571287712,
+          "std_ms": 3.8495384351406408
+        },
+        "sync": {
+          "mean_ms": 19.32480737741571,
+          "std_ms": 0.7043887876518716
+        },
+        "optimizer": {
+          "mean_ms": 159.4473593722796,
+          "std_ms": 3.11157510319905
+        },
+        "total": {
+          "mean_ms": 533.4709999879124,
+          "std_ms": 3.3462400995816886
+        }
+      },
+      "memory": [
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 2.6641082763671875,
+          "rss_after_init_gib": 0.9253082275390625
+        },
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 2.6710052490234375,
+          "rss_after_init_gib": 0.9253692626953125
+        }
+      ],
+      "ranks_identical": true
+    },
+    {
+      "variant": "bucketed_1",
+      "world_size": 2,
+      "summary": {
+        "compute": {
+          "mean_ms": 365.83737500041025,
+          "std_ms": 8.358974220424184
+        },
+        "sync": {
+          "mean_ms": 19.354359377757646,
+          "std_ms": 2.6534863560634507
+        },
+        "optimizer": {
+          "mean_ms": 167.14672899979632,
+          "std_ms": 15.696779336039405
+        },
+        "total": {
+          "mean_ms": 544.9744009893038,
+          "std_ms": 21.767614945655637
+        }
+      },
+      "memory": [
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 2.6641387939453125,
+          "rss_after_init_gib": 0.925750732421875
+        },
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 2.675018310546875,
+          "rss_after_init_gib": 0.925537109375
+        }
+      ],
+      "ranks_identical": true
+    },
+    {
+      "variant": "bucketed_10",
+      "world_size": 2,
+      "summary": {
+        "compute": {
+          "mean_ms": 370.101296743087,
+          "std_ms": 8.801499050911557
+        },
+        "sync": {
+          "mean_ms": 19.739614363061264,
+          "std_ms": 4.079167645065953
+        },
+        "optimizer": {
+          "mean_ms": 163.02450012153713,
+          "std_ms": 5.163374379653587
+        },
+        "total": {
+          "mean_ms": 543.4014583734097,
+          "std_ms": 10.509862656526597
+        }
+      },
+      "memory": [
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 2.863494873046875,
+          "rss_after_init_gib": 0.9248504638671875
+        },
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 2.871734619140625,
+          "rss_after_init_gib": 0.92449951171875
+        }
+      ],
+      "ranks_identical": true
+    },
+    {
+      "variant": "bucketed_100",
+      "world_size": 2,
+      "summary": {
+        "compute": {
+          "mean_ms": 384.2441147498903,
+          "std_ms": 8.099601442153967
+        },
+        "sync": {
+          "mean_ms": 35.31721862964332,
+          "std_ms": 4.019062621078459
+        },
+        "optimizer": {
+          "mean_ms": 162.83751023729565,
+          "std_ms": 3.1999036711616715
+        },
+        "total": {
+          "mean_ms": 572.438015617081,
+          "std_ms": 7.984770687745698
+        }
+      },
+      "memory": [
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 3.10870361328125,
+          "rss_after_init_gib": 0.9251708984375
+        },
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 3.120574951171875,
+          "rss_after_init_gib": 0.9259033203125
+        }
+      ],
+      "ranks_identical": true
+    },
+    {
+      "variant": "bucketed_1000",
+      "world_size": 2,
+      "summary": {
+        "compute": {
+          "mean_ms": 361.7068903768086,
+          "std_ms": 2.493620758570671
+        },
+        "sync": {
+          "mean_ms": 121.67147400032263,
+          "std_ms": 4.433900371210519
+        },
+        "optimizer": {
+          "mean_ms": 159.25093748955987,
+          "std_ms": 2.2523000320176245
+        },
+        "total": {
+          "mean_ms": 632.1763959931559,
+          "std_ms": 4.493385271532567
+        }
+      },
+      "memory": [
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 3.117279052734375,
+          "rss_after_init_gib": 0.9255828857421875
+        },
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.9583339691162109,
+          "peak_rss_gib": 3.114837646484375,
+          "rss_after_init_gib": 0.925018310546875
+        }
+      ],
+      "ranks_identical": true
+    },
+    {
+      "variant": "individual+sharded",
+      "world_size": 2,
+      "summary": {
+        "compute": {
+          "mean_ms": 348.59769775357563,
+          "std_ms": 2.751981379766956
+        },
+        "sync": {
+          "mean_ms": 20.088166624191217,
+          "std_ms": 1.373769221941696
+        },
+        "optimizer": {
+          "mean_ms": 197.1328750005341,
+          "std_ms": 2.9519437025096646
+        },
+        "total": {
+          "mean_ms": 559.811546751007,
+          "std_ms": 3.6323744597529464
+        }
+      },
+      "memory": [
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.45719146728515625,
+          "peak_rss_gib": 2.5693817138671875,
+          "rss_after_init_gib": 0.925445556640625
+        },
+        {
+          "params_gib": 0.47916698455810547,
+          "grads_gib": 0.47916698455810547,
+          "optimizer_state_gib": 0.5011425018310547,
+          "peak_rss_gib": 2.6194305419921875,
+          "rss_after_init_gib": 0.9255218505859375
+        }
+      ],
+      "ranks_identical": true
+    }
+  ]
+}

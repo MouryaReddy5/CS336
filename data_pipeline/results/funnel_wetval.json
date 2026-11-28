@@ -1,0 +1,117 @@
+{
+  "thresholds": {
+    "lang_score": 0.5,
+    "nsfw": 0.5,
+    "toxic": 0.5,
+    "quality": 0.0003,
+    "gopher_full": false,
+    "min_words_after_line_dedup": 50,
+    "minhash": [
+      120,
+      20,
+      5,
+      0.8
+    ]
+  },
+  "funnel": [
+    {
+      "stage": "input documents",
+      "docs": 21463,
+      "gpt2_tokens": 68984304
+    },
+    {
+      "stage": "non-empty text",
+      "docs": 21463,
+      "gpt2_tokens": 68984304
+    },
+    {
+      "stage": "English (fastText P(en) >= 0.5)",
+      "docs": 8606,
+      "gpt2_tokens": 14015141
+    },
+    {
+      "stage": "not NSFW / toxic (P <= 0.5)",
+      "docs": 8506,
+      "gpt2_tokens": 13908952
+    },
+    {
+      "stage": "passes Gopher rules",
+      "docs": 7417,
+      "gpt2_tokens": 12331454
+    },
+    {
+      "stage": "exact line dedup (docs left with >= 50 words)",
+      "docs": 6932,
+      "gpt2_tokens": 8295041
+    },
+    {
+      "stage": "quality classifier P(wiki) >= 0.0003 (on line-deduped text)",
+      "docs": 3806,
+      "gpt2_tokens": 5258598
+    },
+    {
+      "stage": "MinHash/LSH fuzzy dedup (J >= 0.8), then PII masking",
+      "docs": 3803,
+      "gpt2_tokens": 5264000
+    }
+  ],
+  "english_docs": 8606,
+  "rejected_by_each_filter_alone_among_english": {
+    "nsfw": 49,
+    "toxic": 91,
+    "gopher_any": 1135,
+    "gopher_full_any": 1316,
+    "quality_on_raw_text": 6147
+  },
+  "gopher_rule_counts_among_english": {
+    "alpha_words": 513,
+    "word_count": 636,
+    "ellipsis_lines": 230,
+    "mean_word_len": 49
+  },
+  "gopher_full_rule_counts_among_english": {
+    "alpha_words": 513,
+    "word_count": 636,
+    "stop_words": 715,
+    "ellipsis_ratio": 221,
+    "ellipsis_lines": 230,
+    "mean_word_len": 49,
+    "hash_ratio": 7
+  },
+  "p_quality_raw_text_quantiles_english": {
+    "0.1": 0.0,
+    "0.25": 0.0,
+    "0.5": 0.0,
+    "0.75": 0.0006,
+    "0.9": 0.0151
+  },
+  "stage2": {
+    "nonblank_lines_before_line_dedup": 1182162,
+    "nonblank_lines_after_line_dedup": 483834,
+    "docs_after_line_dedup": 6932,
+    "tokens_after_line_dedup": 8295041,
+    "docs_after_quality": 3806,
+    "tokens_after_quality": 5258598,
+    "p_quality_after_line_dedup_quantiles": {
+      "0.1": 1.0436278898851015e-05,
+      "0.25": 2.544537346693687e-05,
+      "0.5": 0.0005517438403330743,
+      "0.75": 0.014554208144545555,
+      "0.9": 0.15214568376541138
+    },
+    "minhash": {
+      "docs": 3806,
+      "candidate_pairs_incl_repeats": 36,
+      "jaccard_computed": 4,
+      "merges": 3,
+      "duplicate_clusters": 1,
+      "docs_in_duplicate_clusters": 4,
+      "removed": 3
+    },
+    "pii_masked": {
+      "email": 1398,
+      "ip": 38,
+      "phone": 1754
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "filtered_train": {
+    "docs": 18941,
+    "bytes": 109997347,
+    "tokens_data_tok": 32559511
+  },
+  "unfiltered_train": {
+    "docs": 38692,
+    "bytes": 299824510,
+    "tokens_data_tok": 112205013
+  },
+  "filtered_valid": {
+    "docs": 3803,
+    "bytes": 22015502,
+    "tokens_data_tok": 6579471
+  }
+}

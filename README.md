@@ -1,6 +1,20 @@
-# CS336: Language Modeling from Scratch
+# CS336: Language Modeling from Scratch, on a MacBook
 
-My implementation of the core of Stanford's [CS336](https://stanford-cs336.github.io/) Assignment 1, which builds every piece of a language model from scratch:
+My implementation of all five assignments of Stanford's [CS336](https://stanford-cs336.github.io/) (Spring 2025). The course runs on H100 clusters; everything here was built, trained and measured on one MacBook (Apple M5, 24 GB) using PyTorch's MPS (Metal) backend, with MLX for fast generation in Assignment 5. Where the course setup could not be reproduced on a laptop, each assignment's README says what was changed and why.
+
+| Assignment | What it covers | Headline result | Write-up |
+|---|---|---|---|
+| **1. Basics** | BPE tokenizer, Transformer LM, AdamW, training loop, all from tensor operations | 17.6M-parameter model trained on TinyStories in 37 minutes, validation loss 1.716 | below |
+| **2. Systems** | Benchmarking and profiling, FlashAttention-2 (pure PyTorch and Metal kernels), four DDP variants, ZeRO-1 sharded optimizer | Correctness of every variant checked against a reference; timings on the M5 GPU and on gloo across CPU processes | [`systems/`](systems/README.md) |
+| **3. Scaling laws** | IsoFLOP study of 28 models, Chinchilla approaches 2 and 3, prediction of a held-out budget | N_opt ∝ C^0.52 (approach 2) / C^0.47 (approach 3); predicted loss 1.794 (1.754–1.834) at 1e15 FLOPs, actual 1.808 | [`scaling/`](scaling/README.md) |
+| **4. Data** | Common Crawl: HTML extraction, language ID, PII masking, harmful-content and quality classifiers, Gopher rules, exact and MinHash dedup | 5.9% of tokens survive the full pipeline; a model trained on filtered text has 45% lower perplexity on held-out filtered text than one trained on unfiltered text (an evaluation that favours it; see the caveats) | [`data_pipeline/`](data_pipeline/README.md) |
+| **5. Alignment** | SFT and GRPO on GSM8K with Qwen2.5-0.5B, LoRA, MLX generation | GSM8K test accuracy: 12.1% zero-shot → 36.2% after SFT → **45.3% after GRPO** | [`alignment/`](alignment/README.md) |
+
+Tests: `pytest` runs the suites for all five assignments (see [Tests](#tests)).
+
+# Assignment 1: Basics
+
+Every piece of a language model, built from scratch:
 
 - a byte-level BPE tokenizer (training and encoding)
 - a LLaMA-style Transformer
@@ -10,8 +24,6 @@ My implementation of the core of Stanford's [CS336](https://stanford-cs336.githu
 - the training loop and text generation
 
 The model is built only from PyTorch tensor operations and `nn.Parameter`. It does not use `nn.Linear`, `nn.Embedding`, `F.softmax`, `F.scaled_dot_product_attention`, `F.cross_entropy` or `torch.optim.AdamW`. Each component is tested against PyTorch's own version.
-
-Everything below was trained and measured on a MacBook (Apple M5, 24 GB) using PyTorch's MPS (Metal) backend.
 
 ## Results
 
@@ -80,11 +92,11 @@ A naive trainer recounts every pair after every merge. This one only updates the
 ## Tests
 
 ```bash
-uv venv --python 3.12 && uv pip install -e ".[test]"
+uv venv --python 3.12 && uv pip install -e ".[all]"     # or ".[test]" for Assignment 1 only
 .venv/bin/python -m pytest
 ```
 
-All 44 tests pass. Each component is checked against a reference:
+Assignments 2–5 have their own test files (`tests/test_systems_*`, `test_scaling_*`, `test_data_*`, `test_alignment_*`), described in each README. The Assignment 1 suite has 44 tests, each checking a component against a reference:
 
 | Test | Reference |
 |---|---|
@@ -117,13 +129,18 @@ Run `scripts/download_data.sh` without an argument to fetch the full 2.2 GB trai
 ## Layout
 
 ```
+minilm/               Assignment 1: the language model and training code
+systems/              Assignment 2: FlashAttention-2, DDP, sharded optimizer, benchmarks
+scaling/              Assignment 3: IsoFLOP sweep and scaling-law fits
+data_pipeline/        Assignment 4: Common Crawl filtering
+alignment/            Assignment 5: SFT and GRPO
 minilm/bpe.py         BPE training
 minilm/tokenizer.py   Tokenizer (encode / decode / streaming)
 minilm/model.py       Model components and TransformerLM.generate
 minilm/training.py    Loss, AdamW, LR schedule, clipping, data loader, checkpoints
 scripts/              Download, tokenizer training, tokenization, training, plotting, sampling
 tests/                pytest suite
-docs/                 Loss curve
+docs/                 Plots for every assignment
 ```
 
 ## References

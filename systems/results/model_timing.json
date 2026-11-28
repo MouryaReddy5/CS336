@@ -1,0 +1,967 @@
+{
+  "environment": {
+    "torch": "2.15.0",
+    "machine": "arm64",
+    "macos": "27.2.1",
+    "mps_high_watermark_ratio": "0.6",
+    "other_jobs_at_start": [],
+    "time": "2026-11-28 21:22:22",
+    "other_jobs_at_end": []
+  },
+  "results": [
+    {
+      "size": "small",
+      "context": 512,
+      "batch": 4,
+      "dtype": "fp32",
+      "mode": "train",
+      "warmup": 3,
+      "steps": 10,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 296.5827875013929,
+          "std_ms": 0.455562414514225,
+          "min_ms": 295.6166659714654,
+          "n": 10
+        },
+        "backward": {
+          "mean_ms": 643.7247248890344,
+          "std_ms": 0.9406193861376507,
+          "min_ms": 642.093374975957,
+          "n": 10
+        },
+        "optimizer": {
+          "mean_ms": 75.48457510420121,
+          "std_ms": 0.2752872799574234,
+          "min_ms": 75.19270799821243,
+          "n": 10
+        },
+        "total": {
+          "mean_ms": 1015.7920874946285,
+          "std_ms": 1.222258454658305,
+          "min_ms": 1014.2740409937687,
+          "n": 10
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.48166942596435547,
+          "driver_gib": 1.00848388671875
+        },
+        "after_forward": {
+          "allocated_gib": 4.460635423660278,
+          "driver_gib": 5.01629638671875
+        },
+        "after_backward": {
+          "allocated_gib": 0.982473611831665,
+          "driver_gib": 6.02801513671875
+        },
+        "end": {
+          "allocated_gib": 1.4434826374053955,
+          "driver_gib": 7.02801513671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 363.0944999749772,
+          "backward": 658.0165000050329,
+          "optimizer": 85.02387499902397,
+          "total": 1106.134874979034
+        },
+        {
+          "forward": 295.9377919905819,
+          "backward": 644.6700420347042,
+          "optimizer": 74.70579096116126,
+          "total": 1015.3136249864474
+        },
+        {
+          "forward": 296.98199999984354,
+          "backward": 640.2074579964392,
+          "optimizer": 75.0545000191778,
+          "total": 1012.2439580154605
+        },
+        {
+          "forward": 297.29800001950935,
+          "backward": 642.093374975957,
+          "optimizer": 75.26370900450274,
+          "total": 1014.6550839999691
+        },
+        {
+          "forward": 296.81983299087733,
+          "backward": 644.9613749864511,
+          "optimizer": 76.09416701598093,
+          "total": 1017.8753749933094
+        },
+        {
+          "forward": 296.4707079809159,
+          "backward": 644.8729169787839,
+          "optimizer": 75.586499995552,
+          "total": 1016.9301249552518
+        },
+        {
+          "forward": 296.39591701561585,
+          "backward": 643.6149579822086,
+          "optimizer": 75.64362499397248,
+          "total": 1015.6544999917969
+        },
+        {
+          "forward": 296.36670800391585,
+          "backward": 643.1662079994567,
+          "optimizer": 75.33370901364833,
+          "total": 1014.8666250170209
+        },
+        {
+          "forward": 296.79554200265557,
+          "backward": 644.5813329773955,
+          "optimizer": 75.44849999248981,
+          "total": 1016.8253749725409
+        },
+        {
+          "forward": 295.6166659714654,
+          "backward": 642.9767090012319,
+          "optimizer": 75.68066602107137,
+          "total": 1014.2740409937687
+        },
+        {
+          "forward": 296.4889170252718,
+          "backward": 643.1598329800181,
+          "optimizer": 75.22712502395734,
+          "total": 1014.8758750292473
+        },
+        {
+          "forward": 297.04704199684784,
+          "backward": 644.3839159910567,
+          "optimizer": 75.37504198262468,
+          "total": 1016.8059999705292
+        },
+        {
+          "forward": 296.52854200685397,
+          "backward": 643.4366250177845,
+          "optimizer": 75.19270799821243,
+          "total": 1015.1578750228509
+        }
+      ]
+    },
+    {
+      "size": "small",
+      "context": 512,
+      "batch": 4,
+      "dtype": "bf16",
+      "mode": "train",
+      "warmup": 3,
+      "steps": 10,
+      "params": 128625408,
+      "summary": {
+        "forward": {
+          "mean_ms": 193.9962789940182,
+          "std_ms": 0.7920939039198656,
+          "min_ms": 192.88595800753683,
+          "n": 10
+        },
+        "backward": {
+          "mean_ms": 399.7720374900382,
+          "std_ms": 1.4624416763092734,
+          "min_ms": 398.1927920249291,
+          "n": 10
+        },
+        "optimizer": {
+          "mean_ms": 75.83595840260386,
+          "std_ms": 0.38933371728018545,
+          "min_ms": 75.50733303651214,
+          "n": 10
+        },
+        "total": {
+          "mean_ms": 669.6042748866603,
+          "std_ms": 1.4073147287748342,
+          "min_ms": 667.6300829858519,
+          "n": 10
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 0.48166942596435547,
+          "driver_gib": 1.00848388671875
+        },
+        "after_forward": {
+          "allocated_gib": 3.3165314197540283,
+          "driver_gib": 4.07879638671875
+        },
+        "after_backward": {
+          "allocated_gib": 0.996389627456665,
+          "driver_gib": 5.26629638671875
+        },
+        "end": {
+          "allocated_gib": 1.5118420124053955,
+          "driver_gib": 6.32879638671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 255.20770903676748,
+          "backward": 431.547790998593,
+          "optimizer": 84.84612498432398,
+          "total": 771.6016250196844
+        },
+        {
+          "forward": 192.7040839800611,
+          "backward": 402.4267499917187,
+          "optimizer": 75.84000000497326,
+          "total": 670.970833976753
+        },
+        {
+          "forward": 195.39162499131635,
+          "backward": 399.4657089933753,
+          "optimizer": 76.49058301467448,
+          "total": 671.3479169993661
+        },
+        {
+          "forward": 193.79404198843986,
+          "backward": 401.8468750291504,
+          "optimizer": 76.65270799770951,
+          "total": 672.2936250152998
+        },
+        {
+          "forward": 193.49416601471603,
+          "backward": 398.27224996406585,
+          "optimizer": 75.86366700707003,
+          "total": 667.6300829858519
+        },
+        {
+          "forward": 195.5804579774849,
+          "backward": 398.6086249933578,
+          "optimizer": 75.67479199497029,
+          "total": 669.863874965813
+        },
+        {
+          "forward": 193.70175001677126,
+          "backward": 401.0099579463713,
+          "optimizer": 75.52691700402647,
+          "total": 670.238624967169
+        },
+        {
+          "forward": 194.01420798385516,
+          "backward": 398.1927920249291,
+          "optimizer": 75.51674998831004,
+          "total": 667.7237499970943
+        },
+        {
+          "forward": 194.90766595117748,
+          "backward": 398.606542032212,
+          "optimizer": 75.73674997547641,
+          "total": 669.2509579588659
+        },
+        {
+          "forward": 193.4327919734642,
+          "backward": 401.6204579966143,
+          "optimizer": 75.50733303651214,
+          "total": 670.5605830065906
+        },
+        {
+          "forward": 193.6496249982156,
+          "backward": 398.809332982637,
+          "optimizer": 76.03662501787767,
+          "total": 668.4955829987302
+        },
+        {
+          "forward": 194.50212502852082,
+          "backward": 399.71304195933044,
+          "optimizer": 75.53466700483114,
+          "total": 669.7498339926824
+        },
+        {
+          "forward": 192.88595800753683,
+          "backward": 401.04049997171387,
+          "optimizer": 76.30937499925494,
+          "total": 670.2358329785056
+        }
+      ]
+    },
+    {
+      "size": "medium",
+      "context": 512,
+      "batch": 4,
+      "dtype": "fp32",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "train",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.65 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 64.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to dis",
+      "oom": true
+    },
+    {
+      "size": "medium",
+      "context": 512,
+      "batch": 4,
+      "dtype": "fp32",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "forward_backward",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.65 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 64.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to dis",
+      "oom": true
+    },
+    {
+      "size": "medium",
+      "context": 512,
+      "batch": 4,
+      "dtype": "fp32",
+      "mode": "inference",
+      "warmup": 3,
+      "steps": 10,
+      "params": 423183360,
+      "summary": {
+        "forward": {
+          "mean_ms": 891.1062998115085,
+          "std_ms": 10.838571091819643,
+          "min_ms": 880.2774169598706,
+          "n": 10
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 1.5784645080566406,
+          "driver_gib": 2.0084991455078125
+        },
+        "after_forward": {
+          "allocated_gib": 1.5784645080566406,
+          "driver_gib": 3.00848388671875
+        },
+        "end": {
+          "allocated_gib": 1.5784645080566406,
+          "driver_gib": 3.00848388671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 979.169708036352
+        },
+        {
+          "forward": 882.0807919837534
+        },
+        {
+          "forward": 908.9762500370853
+        },
+        {
+          "forward": 892.0753750135191
+        },
+        {
+          "forward": 906.79654100677
+        },
+        {
+          "forward": 908.4567910176702
+        },
+        {
+          "forward": 883.3386250189506
+        },
+        {
+          "forward": 882.5737910228781
+        },
+        {
+          "forward": 883.399999991525
+        },
+        {
+          "forward": 884.3278330168687
+        },
+        {
+          "forward": 880.2774169598706
+        },
+        {
+          "forward": 887.0197500218637
+        },
+        {
+          "forward": 902.7968750451691
+        }
+      ]
+    },
+    {
+      "size": "medium",
+      "context": 512,
+      "batch": 4,
+      "dtype": "bf16",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "train",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.66 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 4.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to disa",
+      "oom": true
+    },
+    {
+      "size": "medium",
+      "context": 512,
+      "batch": 4,
+      "dtype": "bf16",
+      "mode": "forward_backward",
+      "warmup": 3,
+      "steps": 10,
+      "params": 423183360,
+      "summary": {
+        "forward": {
+          "mean_ms": 524.0194457932375,
+          "std_ms": 9.9361546547676,
+          "min_ms": 517.3500420060009,
+          "n": 10
+        },
+        "backward": {
+          "mean_ms": 1083.2174041075632,
+          "std_ms": 8.580564297804274,
+          "min_ms": 1077.0516670309007,
+          "n": 10
+        },
+        "optimizer": {
+          "mean_ms": 0.3108043107204139,
+          "std_ms": 0.00810849422866749,
+          "min_ms": 0.29254204127937555,
+          "n": 10
+        },
+        "total": {
+          "mean_ms": 1607.5476542115211,
+          "std_ms": 11.123646272885262,
+          "min_ms": 1596.610333013814,
+          "n": 10
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 1.5784645080566406,
+          "driver_gib": 2.0084991455078125
+        },
+        "after_forward": {
+          "allocated_gib": 9.010860681533813,
+          "driver_gib": 9.25848388671875
+        },
+        "after_backward": {
+          "allocated_gib": 3.1567766666412354,
+          "driver_gib": 9.68035888671875
+        },
+        "end": {
+          "allocated_gib": 1.5784647464752197,
+          "driver_gib": 9.74285888671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 622.7323750499636,
+          "backward": 1128.8677499978803,
+          "optimizer": 0.3485409542918205,
+          "total": 1751.9486660021357
+        },
+        {
+          "forward": 533.8863750221208,
+          "backward": 1075.8652499644086,
+          "optimizer": 0.31758303521201015,
+          "total": 1610.0692080217414
+        },
+        {
+          "forward": 519.5613749674521,
+          "backward": 1078.309917007573,
+          "optimizer": 0.2965829917229712,
+          "total": 1598.167874966748
+        },
+        {
+          "forward": 545.8907089778222,
+          "backward": 1079.405291005969,
+          "optimizer": 0.31154201133176684,
+          "total": 1625.607541995123
+        },
+        {
+          "forward": 519.5704159559682,
+          "backward": 1099.5247500250116,
+          "optimizer": 0.30670897103846073,
+          "total": 1619.4018749520183
+        },
+        {
+          "forward": 519.8484580032527,
+          "backward": 1098.7925420049578,
+          "optimizer": 0.3203750238753855,
+          "total": 1618.961375032086
+        },
+        {
+          "forward": 517.3500420060009,
+          "backward": 1083.0662910011597,
+          "optimizer": 0.29254204127937555,
+          "total": 1600.70887504844
+        },
+        {
+          "forward": 539.2086249776185,
+          "backward": 1077.0516670309007,
+          "optimizer": 0.30929199419915676,
+          "total": 1616.5695840027183
+        },
+        {
+          "forward": 519.5678329910152,
+          "backward": 1081.1561250011437,
+          "optimizer": 0.3201670479029417,
+          "total": 1601.0441250400618
+        },
+        {
+          "forward": 519.8880829848349,
+          "backward": 1078.5222920239903,
+          "optimizer": 0.3180829808115959,
+          "total": 1598.7284579896368
+        },
+        {
+          "forward": 519.9150840053335,
+          "backward": 1078.6538329557516,
+          "optimizer": 0.30933303060010076,
+          "total": 1598.8782499916852
+        },
+        {
+          "forward": 518.2897910126485,
+          "backward": 1078.0117500107735,
+          "optimizer": 0.3087919903919101,
+          "total": 1596.610333013814
+        },
+        {
+          "forward": 520.6654170178808,
+          "backward": 1077.989500015974,
+          "optimizer": 0.31120801577344537,
+          "total": 1598.9661250496283
+        }
+      ]
+    },
+    {
+      "size": "large",
+      "context": 512,
+      "batch": 4,
+      "dtype": "fp32",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "train",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.65 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 10.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to dis",
+      "oom": true
+    },
+    {
+      "size": "large",
+      "context": 512,
+      "batch": 4,
+      "dtype": "fp32",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "forward_backward",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.65 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 10.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to dis",
+      "oom": true
+    },
+    {
+      "size": "large",
+      "context": 512,
+      "batch": 4,
+      "dtype": "fp32",
+      "mode": "inference",
+      "warmup": 3,
+      "steps": 10,
+      "params": 969411840,
+      "summary": {
+        "forward": {
+          "mean_ms": 1866.4571751025505,
+          "std_ms": 1.6604180735222644,
+          "min_ms": 1863.9493329683319,
+          "n": 10
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 3.6118288040161133,
+          "driver_gib": 4.0084991455078125
+        },
+        "after_forward": {
+          "allocated_gib": 3.6118288040161133,
+          "driver_gib": 5.00848388671875
+        },
+        "end": {
+          "allocated_gib": 3.6118288040161133,
+          "driver_gib": 5.00848388671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 1895.148292009253
+        },
+        {
+          "forward": 1869.730584032368
+        },
+        {
+          "forward": 1866.5654580108821
+        },
+        {
+          "forward": 1864.9506669607945
+        },
+        {
+          "forward": 1865.8513340051286
+        },
+        {
+          "forward": 1866.192499990575
+        },
+        {
+          "forward": 1866.4562910562381
+        },
+        {
+          "forward": 1866.0651670070365
+        },
+        {
+          "forward": 1863.9493329683319
+        },
+        {
+          "forward": 1866.4881250006147
+        },
+        {
+          "forward": 1866.1836250103079
+        },
+        {
+          "forward": 1868.7988339806907
+        },
+        {
+          "forward": 1869.6358750457875
+        }
+      ]
+    },
+    {
+      "size": "large",
+      "context": 512,
+      "batch": 4,
+      "dtype": "bf16",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "train",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.63 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 80.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to dis",
+      "oom": true
+    },
+    {
+      "size": "large",
+      "context": 512,
+      "batch": 4,
+      "dtype": "bf16",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "forward_backward",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.63 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 80.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to dis",
+      "oom": true
+    },
+    {
+      "size": "large",
+      "context": 512,
+      "batch": 4,
+      "dtype": "bf16",
+      "mode": "inference",
+      "warmup": 3,
+      "steps": 10,
+      "params": 969411840,
+      "summary": {
+        "forward": {
+          "mean_ms": 1065.1877750002313,
+          "std_ms": 10.824798247372783,
+          "min_ms": 1054.4528749887832,
+          "n": 10
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 3.6118288040161133,
+          "driver_gib": 4.0084991455078125
+        },
+        "after_forward": {
+          "allocated_gib": 3.6118288040161133,
+          "driver_gib": 5.00848388671875
+        },
+        "end": {
+          "allocated_gib": 3.6118288040161133,
+          "driver_gib": 5.00848388671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 1316.0691669909284
+        },
+        {
+          "forward": 1054.822833975777
+        },
+        {
+          "forward": 1098.1597090139985
+        },
+        {
+          "forward": 1064.4978749915026
+        },
+        {
+          "forward": 1061.4108750014566
+        },
+        {
+          "forward": 1059.3070830218494
+        },
+        {
+          "forward": 1081.9404580397531
+        },
+        {
+          "forward": 1058.2504170015454
+        },
+        {
+          "forward": 1082.9759999760427
+        },
+        {
+          "forward": 1058.0979579826817
+        },
+        {
+          "forward": 1055.6131670018658
+        },
+        {
+          "forward": 1075.331041996833
+        },
+        {
+          "forward": 1054.4528749887832
+        }
+      ]
+    },
+    {
+      "size": "xl",
+      "context": 512,
+      "batch": 4,
+      "dtype": "fp32",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "train",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.64 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 100.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to di",
+      "oom": true
+    },
+    {
+      "size": "xl",
+      "context": 512,
+      "batch": 4,
+      "dtype": "fp32",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "forward_backward",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.64 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 100.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to di",
+      "oom": true
+    },
+    {
+      "size": "xl",
+      "context": 512,
+      "batch": 4,
+      "dtype": "fp32",
+      "mode": "inference",
+      "warmup": 3,
+      "steps": 10,
+      "params": 1998235200,
+      "summary": {
+        "forward": {
+          "mean_ms": 3712.1340707002673,
+          "std_ms": 64.9592506152343,
+          "min_ms": 3607.744958018884,
+          "n": 10
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 7.611753702163696,
+          "driver_gib": 8.07098388671875
+        },
+        "after_forward": {
+          "allocated_gib": 7.611753702163696,
+          "driver_gib": 9.07098388671875
+        },
+        "end": {
+          "allocated_gib": 7.611753702163696,
+          "driver_gib": 9.07098388671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 3648.2814580085687
+        },
+        {
+          "forward": 3571.0415419889614
+        },
+        {
+          "forward": 3574.0311670233496
+        },
+        {
+          "forward": 3607.744958018884
+        },
+        {
+          "forward": 3610.1655829697847
+        },
+        {
+          "forward": 3658.4975829464383
+        },
+        {
+          "forward": 3714.9043749668635
+        },
+        {
+          "forward": 3759.986542048864
+        },
+        {
+          "forward": 3797.3459170316346
+        },
+        {
+          "forward": 3755.147207994014
+        },
+        {
+          "forward": 3727.681541000493
+        },
+        {
+          "forward": 3746.3036670233123
+        },
+        {
+          "forward": 3743.5633330023848
+        }
+      ]
+    },
+    {
+      "size": "xl",
+      "context": 512,
+      "batch": 4,
+      "dtype": "bf16",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "train",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.56 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 100.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to di",
+      "oom": true
+    },
+    {
+      "size": "xl",
+      "context": 512,
+      "batch": 4,
+      "dtype": "bf16",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "forward_backward",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.56 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 100.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to di",
+      "oom": true
+    },
+    {
+      "size": "xl",
+      "context": 512,
+      "batch": 4,
+      "dtype": "bf16",
+      "mode": "inference",
+      "warmup": 3,
+      "steps": 10,
+      "params": 1998235200,
+      "summary": {
+        "forward": {
+          "mean_ms": 1830.1278959203046,
+          "std_ms": 2.053741903030403,
+          "min_ms": 1828.244958014693,
+          "n": 10
+        }
+      },
+      "memory": {
+        "after_init": {
+          "allocated_gib": 7.611753702163696,
+          "driver_gib": 8.07098388671875
+        },
+        "after_forward": {
+          "allocated_gib": 7.611753702163696,
+          "driver_gib": 9.07098388671875
+        },
+        "end": {
+          "allocated_gib": 7.611753702163696,
+          "driver_gib": 9.07098388671875
+        }
+      },
+      "per_step_ms": [
+        {
+          "forward": 1858.6112089687958
+        },
+        {
+          "forward": 1828.6526669980958
+        },
+        {
+          "forward": 1829.4933330034837
+        },
+        {
+          "forward": 1828.244958014693
+        },
+        {
+          "forward": 1828.710708010476
+        },
+        {
+          "forward": 1834.2350420425646
+        },
+        {
+          "forward": 1830.262167030014
+        },
+        {
+          "forward": 1833.3087079809047
+        },
+        {
+          "forward": 1828.8136670016684
+        },
+        {
+          "forward": 1829.529292008374
+        },
+        {
+          "forward": 1828.9260000456125
+        },
+        {
+          "forward": 1828.798042028211
+        },
+        {
+          "forward": 1830.4503750405274
+        }
+      ]
+    },
+    {
+      "size": "2.7B",
+      "context": 512,
+      "batch": 4,
+      "dtype": "fp32",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "train",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.57 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 100.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to di",
+      "oom": true
+    },
+    {
+      "size": "2.7B",
+      "context": 512,
+      "batch": 4,
+      "dtype": "fp32",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "forward_backward",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.57 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 100.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to di",
+      "oom": true
+    },
+    {
+      "size": "2.7B",
+      "context": 512,
+      "batch": 4,
+      "dtype": "fp32",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "inference",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.57 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 100.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to di",
+      "oom": true
+    },
+    {
+      "size": "2.7B",
+      "context": 512,
+      "batch": 4,
+      "dtype": "bf16",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "train",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.57 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 100.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to di",
+      "oom": true
+    },
+    {
+      "size": "2.7B",
+      "context": 512,
+      "batch": 4,
+      "dtype": "bf16",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "forward_backward",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.57 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 100.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to di",
+      "oom": true
+    },
+    {
+      "size": "2.7B",
+      "context": 512,
+      "batch": 4,
+      "dtype": "bf16",
+      "warmup": 3,
+      "steps": 10,
+      "mode": "inference",
+      "error": "RuntimeError: out of memory: MPS backend out of memory (MPS allocated: 10.57 GiB, other allocations: 704.00 KiB, max allowed: 10.66 GiB). Tried to allocate 100.00 MiB on shared pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to di",
+      "oom": true
+    }
+  ]
+}
